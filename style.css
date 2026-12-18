@@ -1,3 +1,8 @@
+/* police Overpass, hébergée avec le site (aucun appel à Google) */
+@font-face{font-family:Overpass;font-style:normal;font-weight:400 800;font-display:swap;src:url(polices/overpass-latin.woff2) format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Overpass;font-style:normal;font-weight:400 800;font-display:swap;src:url(polices/overpass-latin-ext.woff2) format("woff2");
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 /* couleurs du t-shirt : polo sable, logo or, lettres noires */
 :root{
   --sable:#e3d4b1; --sable2:#d6c49c; --sable3:#efe5cd;
@@ -285,4 +290,24 @@ footer{padding:20px 24px 28px;text-align:center;font-size:14px;color:var(--mut)}
 }
 @media (min-width:1000px) and (min-height:600px) and (prefers-reduced-motion:reduce){.coin,.fils{opacity:1}}
 @media (max-width:760px){.note-lien{display:none}}
-.note-lien .pt{font-style:normal;margin:0 6px;color:var(--mut)}
+.pt{font-style:normal;margin:0 7px 0 4px}
+
+/* pied de page, mention sous le formulaire */
+footer a{color:var(--mut);text-underline-offset:3px}
+footer a:hover{color:var(--encre)}
+.rgpd{font-size:13.5px;line-height:1.45;margin-top:-6px}
+.rgpd a{color:var(--or-fonce);font-weight:700}
+
+/* page des mentions légales */
+.page-texte{max-width:760px;margin:0 auto;padding:120px clamp(18px,4vw,40px) 64px}
+.page-texte h1{font-size:clamp(30px,4vw,42px);line-height:1.1;margin-bottom:8px}
+.page-texte .retour{display:inline-block;margin-bottom:28px;font-weight:700;color:var(--or-fonce);text-decoration:none}
+.page-texte section{margin-top:34px;padding:24px clamp(18px,3vw,30px);background:var(--sable3);border:1px solid #1f20241a;border-radius:20px}
+.page-texte h2{font-size:clamp(22px,2.6vw,27px);margin-bottom:12px}
+.page-texte h3{font-size:18px;margin:18px 0 4px}
+.page-texte p,.page-texte li{font-size:17px;line-height:1.6}
+.page-texte ul{padding-left:20px;margin:6px 0}
+.page-texte dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;font-size:17px}
+.page-texte dt{font-weight:700}
+@media (max-width:560px){.page-texte dl{grid-template-columns:1fr}.page-texte dd{margin-bottom:8px}}
+.a-venir-txt{color:var(--mut);font-style:italic}

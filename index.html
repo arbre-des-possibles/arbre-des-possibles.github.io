@@ -7,9 +7,7 @@
 <meta name="claude:search" content="Site d'un jardinier écopaysagiste du Gard, aux couleurs de son t-shirt : fond sable, logo or, lettres noires. Tout tourne autour de son logo, un arbre dans une demi-lune, qui pousse à l'ouverture : l'arbre doré en fond, au centre de l'écran, et de grosses bulles au premier plan (créer, entretenir, revaloriser, qui suis-je) qui ouvrent une petite carte au survol ; une phrase sous le nom invite à le contacter. Photos qui défilent en bas de page.">
 <meta name="description" content="L'Arbre des Possibles, jardinier et écopaysagiste dans le Gard.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="preload" href="polices/overpass-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -104,6 +102,7 @@
         <div><label for="message">Votre jardin</label><textarea id="message" name="message" required></textarea></div>
         <button type="submit" class="btn">Envoyer</button>
         <p class="mut petit-texte" id="retour">Votre messagerie s'ouvre avec le message prêt.</p>
+        <p class="mut rgpd">Vos coordonnées servent seulement à vous répondre. <a href="mentions-legales.html#confidentialite">En savoir plus</a></p>
       </form>
     </div>
     <aside class="reseaux" aria-label="Autres façons de me joindre">
@@ -129,7 +128,7 @@
 </section>
 </main>
 
-<footer>© <span id="annee">2026</span> L'Arbre des Possibles · Gard</footer>
+<footer>© <span id="annee">2026</span> L'Arbre des Possibles, Clément Lobier EI<i class="pt">·</i>Gard<i class="pt">·</i><a href="mentions-legales.html">Mentions légales et confidentialité</a></footer>
 
 <script src="script.js"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
